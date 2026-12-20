@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "dev.ninefoldrin.ccapothcompat.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "ccapothcompat.refmap.json",
+  "minVersion": "0.8",
+  "mixins": [
+    "ApothicAttributeMapCompatMixin",
+    "EntityConstructionMixin",
+    "LivingEntityConstructionMixin"
+  ]
+}
